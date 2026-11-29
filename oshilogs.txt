@@ -12,39 +12,47 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Regita =====
-[1]Regita      |14:01:57 | 28-11-2026| login OK @regitamalova | score=3630 rank=2119
-[1]Regita      |14:01:57 | 28-11-2026| serverTime=2026-11-28T14:01:56.000Z local=2026-11-28T14:01:57.078Z
+[1]Regita      |14:04:21 | 29-11-2026| login OK @regitamalova | score=3670 rank=2091
+[1]Regita      |14:04:21 | 29-11-2026| serverTime=2026-11-29T14:04:21.000Z local=2026-11-29T14:04:21.746Z
 --> [1]Regita menjalankan: Claim Daily
-[1]Regita      |14:01:58 | 28-11-2026| daily: OK +10 poin score=3640
---> [1]Regita menjalankan: Auto All Tasks (3 pending)
-[1]Regita      |14:02:00 | 28-11-2026| [1/3] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/regitamalova/status/2126677516338679638
-[1]Regita      |14:02:00 | 28-11-2026| delay 10s...
-[1]Regita      |14:02:11 | 28-11-2026| [2/3] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/regitamalova/status/2126677406072293139
-[1]Regita      |14:02:11 | 28-11-2026| delay 10s...
-[1]Regita      |14:02:23 | 28-11-2026| [3/3] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/regitamalova/status/2126677586024653587
-[1]Regita      |14:02:23 | 28-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Regita      |14:02:24 | 28-11-2026| [1/1] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126625492501709 | proof=https://x.com/regitamalova/status/2126677815600406723
+[1]Regita      |14:04:23 | 29-11-2026| daily: OK +10 poin score=3680
+--> [1]Regita menjalankan: Auto All Tasks (7 pending)
+[1]Regita      |14:04:26 | 29-11-2026| [1/7] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040385359241203
+[1]Regita      |14:04:26 | 29-11-2026| delay 10s...
+[1]Regita      |14:04:37 | 29-11-2026| [2/7] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040538521893916
+[1]Regita      |14:04:37 | 29-11-2026| delay 10s...
+[1]Regita      |14:04:49 | 29-11-2026| [3/7] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040515915178474
+[1]Regita      |14:04:49 | 29-11-2026| delay 10s...
+[1]Regita      |14:05:01 | 29-11-2026| [4/7] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040700222558419
+[1]Regita      |14:05:01 | 29-11-2026| delay 10s...
+[1]Regita      |14:05:14 | 29-11-2026| [5/7] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040607560639795
+[1]Regita      |14:05:14 | 29-11-2026| delay 10s...
+[1]Regita      |14:05:26 | 29-11-2026| [6/7] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040744452782058
+[1]Regita      |14:05:26 | 29-11-2026| delay 10s...
+[1]Regita      |14:05:40 | 29-11-2026| [7/7] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/regitamalova/status/2127040934215623726
+[1]Regita      |14:05:40 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Regita      |14:05:41 | 29-11-2026| [1/1] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127028259812774 | proof=https://x.com/regitamalova/status/2127040811263335197
 --> [1]Regita menjalankan: Watch Anime
-[1]Regita      |14:02:25 | 28-11-2026| watch: semua video sudah completed
+[1]Regita      |14:05:42 | 29-11-2026| watch: semua video sudah completed
 --> [1]Regita menjalankan: Read Article
-[1]Regita      |14:02:26 | 28-11-2026| news: 35/35 artikel selesai dibaca
-[1]Regita      |14:02:26 | 28-11-2026| mint eligibility: {"userId":"1717420986361155584","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@regitamalova","status":"submitted","revision":"a69e2f3d-a445-4b33-96df-dd8b6e646
-[1]Regita      |14:02:26 | 28-11-2026| news: semua artikel sudah dibaca
+[1]Regita      |14:05:42 | 29-11-2026| news: 35/35 artikel selesai dibaca
+[1]Regita      |14:05:42 | 29-11-2026| mint eligibility: {"userId":"1717420986361155584","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@regitamalova","status":"submitted","revision":"a69e2f3d-a445-4b33-96df-dd8b6e646
+[1]Regita      |14:05:42 | 29-11-2026| news: semua artikel sudah dibaca
 --> [1]Regita menjalankan: Quiz Anime
 --> [1]Regita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Regita      |14:02:27 | 28-11-2026| music: kedua misi sudah tercapai, stop
-[1]Regita      |14:02:27 | 28-11-2026| mission music-listens-10: sudah diklaim
-[1]Regita      |14:02:27 | 28-11-2026| mission music-minutes-30: sudah diklaim
-[1]Regita      |14:02:27 | 28-11-2026| mission anime-completed-3: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| music: kedua misi sudah tercapai, stop
+[1]Regita      |14:05:44 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regita menjalankan: Claim Missions
-[1]Regita      |14:02:28 | 28-11-2026| mission music-listens-10: sudah diklaim
-[1]Regita      |14:02:28 | 28-11-2026| mission music-minutes-30: sudah diklaim
-[1]Regita      |14:02:28 | 28-11-2026| mission anime-completed-3: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Regita      |14:05:44 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regita menjalankan: Check Eligibility
 
 --- eligibility [1]Regita ---
-  @regitamalova | score=3630 rank=2119
-  tasks    [###############-----] 8/11
+  @regitamalova | score=3670 rank=2091
+  tasks    [##########----------] 7/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +63,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Regita menjalankan: Read Manga
-[1]Regita      |14:02:30 | 28-11-2026| manga: 0/13 chapter belum completed
+[1]Regita      |14:05:46 | 29-11-2026| manga: 0/13 chapter belum completed
 --> [1]Regita menjalankan: Get Gift
-[1]Regita      |14:02:31 | 28-11-2026| gift: 3/12 belum diterima
-[1]Regita      |14:02:32 | 28-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regita      |14:02:34 | 28-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regita      |14:02:36 | 28-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regita      |14:05:48 | 29-11-2026| gift: 3/12 belum diterima
+[1]Regita      |14:05:48 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regita      |14:05:51 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regita      |14:05:53 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Regita menjalankan: Setup Profile
-[1]Regita      |14:02:39 | 28-11-2026| profile: bio="https://x.com/regitamalova" fav=kagura rewardAt=1791687723
-[1]Regita      |14:02:39 | 28-11-2026| profile: bonus sudah diklaim, skip
+[1]Regita      |14:05:56 | 29-11-2026| profile: bio="https://x.com/regitamalova" fav=kagura rewardAt=1791687723
+[1]Regita      |14:05:56 | 29-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Regita menjalankan: Bind Wallet
-[1]Regita      |14:02:39 | 28-11-2026| wallet: sudah terikat GynAzPVLWD... (solana)
+[1]Regita      |14:05:56 | 29-11-2026| wallet: sudah terikat GynAzPVLWD... (solana)
 
 == RINGKASAN ==
-- Regita: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Regita: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
